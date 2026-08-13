@@ -1,6 +1,4 @@
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Node modules
@@ -8,3 +6,4 @@ node_modules
 
 # Build
 dist
+config.bat
